@@ -29,5 +29,5 @@ This app interfaces with the Police.UK API to display crime statistics, neighbou
     npm run dev
 
 
-4.  Use the App
+4.  Use the App:
     Open the URL shown in your browser.
